@@ -412,11 +412,25 @@ def lancer_processus(choice, db):
 
 
 #equiper l'equipe 
-#recuperer dans la base mongodb
+#recuperer les equipements dans la base mongodb
 #	pour chaque perso de l'equipe
-#		afficher les equipement disponibles 
-#		recuperer le choix
+#		creer la liste des equipements disponibles 
+#		creer les options
+#		recuperer le choix avec get_valid_choice
 #		ajouter les bonus de lequipement aux stats du personnage 
+
+#choix action
+#	creer la liste d'options 1 attaquer 2 utiliser une potion
+#	si le joueur a au moins 1 potion
+#		ajouter l'option 2 utiliser une potion
+#	afficher le nombre de potion
+#	recuperer le choix avec get_valid_choice
+#	retourner le choix 
+
+#gagner potion
+#	si la vague du joueur est un multiple de 5
+#		ajouter 1 potion au joueur 
+#		afficher un message ("vous avez x potion(s)")
 
 #potion
 # 	retirer 1 potion au joueur
@@ -426,11 +440,12 @@ def lancer_processus(choice, db):
 #chosir une cible
 #	recuperer les enemis vivants 
 #	si il n'y en a qu'un en viz le choisir automatiquement
-#	option de chosir sur quel enemi on va attaquer 
+#		retourner cet ennemi
+#	cree des messages d'options avec le nom et l'hp pour chaque ennemie vivant
 #	afficher les ennemis vivants
 #	recuperer les enemies vivants et proposer au joueur 
 #	recuperer le choix du joueur 
-#	attaquer l'enemie choisit 
+#	retourner l'enemi choisi
 
 #sauvegarder toutes les 3 vagues 
 #	cree le document de la sauvegarde 
