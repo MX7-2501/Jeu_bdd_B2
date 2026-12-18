@@ -451,7 +451,9 @@ def lancer_processus(choice, db):
 #	cree le document de la sauvegarde 
 #	le reutiliser de la base donnee
 
-#
+#systeme du taux de drop
+#renvoye un nombre entre 0 et 1
+#si < chance alors la potion apparait
 
 #sauvegarder toutes les 3 vagues
 # 	apres chaque vague gagnee
