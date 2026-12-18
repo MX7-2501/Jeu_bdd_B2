@@ -451,6 +451,8 @@ def lancer_processus(choice, db):
 #	cree le document de la sauvegarde 
 #	le reutiliser de la base donnee
 
+#
+
 #sauvegarder toutes les 3 vagues
 # 	apres chaque vague gagnee
 # 		si la vague est un multiple de 3
