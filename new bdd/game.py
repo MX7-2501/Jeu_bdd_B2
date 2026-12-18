@@ -411,7 +411,7 @@ def lancer_processus(choice, db):
 		print("Choix invalide")
 
 
-#equiper l'equipe 
+#equipement de l'equipe 
 #recuperer les equipements dans la base mongodb
 #	pour chaque perso de l'equipe
 #		creer la liste des equipements disponibles 
@@ -439,7 +439,7 @@ def lancer_processus(choice, db):
 
 #chosir une cible
 #	recuperer les enemis vivants 
-#	si il n'y en a qu'un en viz le choisir automatiquement
+#	si il n'y en a qu'un en vie le choisir automatiquement
 #		retourner cet ennemi
 #	cree des messages d'options avec le nom et l'hp pour chaque ennemie vivant
 #	afficher les ennemis vivants
